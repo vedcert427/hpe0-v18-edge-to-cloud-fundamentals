@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HPE0-V18 Edge-to-Cloud Fundamentals: concepts with worked examples</title>
+<meta name="description" content="Study HPE0-V18, HPE Edge-to-Cloud Fundamentals, with concept chapters, worked customer scenarios, objective weights, and practice questions.">
+<link rel="stylesheet" href="styles.css?v=2">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site-nav">
+  <nav class="nav-inner" aria-label="Site">
+    <a class="nav-brand" href="#top">HPE0-V18 Fundamentals</a>
+    <a href="#contents">Contents</a>
+    <a href="#compute">Compute</a>
+    <a href="#storage">Storage</a>
+    <a href="#networking">Networking</a>
+    <a href="#private-cloud">Private cloud</a>
+    <a href="#practice">Practice</a>
+    <a href="#resources">Resources</a>
+    <a href="#faq">FAQ</a>
+  </nav>
+</header>
+
+<main id="main">
+<div id="top"></div>
+
+<section class="hero">
+  <div class="container">
+    <p class="eyebrow">HPE Edge-to-Cloud Fundamentals</p>
+    <h1 class="hero-title">Requirement first.<br>Product second.</h1>
+    <p class="hero-sub">A concept by concept study guide for HPE0-V18, with worked customer scenarios for every objective area and the published weights that should shape your study time.</p>
+    <div class="hero-actions">
+      <a class="button" href="#contents">Start with the contents</a>
+    </div>
+    <p class="hero-note">50 questions. 90 minutes. 65% passing score. Proctored, in English, with no reference material allowed. Weights and format: HPE exam guide, September 2026 Revision 2, checked 2026-12-21.</p>
+  </div>
+</section>
+
+<section class="section alt" id="contents">
+  <div class="container">
+    <div class="section-head">
+      <h2>Contents</h2>
+      <p>Thirteen chapters follow the course modules and the nine exam objectives. The largest weights come first in your study budget, even where the reading order differs.</p>
+    </div>
+    <div class="contents-list">
+      <a href="#start"><span class="num">Start here</span>Format, candidate profile, certification context<span class="weight">Read first</span></a>
+      <a href="#requirements"><span class="num">Chapter 01</span>From requirements to a recommendation<span class="weight">5% objective</span></a>
+      <a href="#positioning"><span class="num">Chapter 02</span>Positioning offerings for a use case<span class="weight">25% objective</span></a>
+      <a href="#compute"><span class="num">Chapter 03</span>HPE compute solutions<span class="weight">Course module 2</span></a>
+      <a href="#storage"><span class="num">Chapter 04</span>HPE storage solutions<span class="weight">Course module 3</span></a>
+      <a href="#networking"><span class="num">Chapter 05</span>HPE networking solutions<span class="weight">Course module 4</span></a>
+      <a href="#management"><span class="num">Chapter 06</span>HPE solutions management<span class="weight">5% objective</span></a>
+      <a href="#virtualization"><span class="num">Chapter 07</span>Virtualization and containers<span class="weight">Course module 6</span></a>
+      <a href="#private-cloud"><span class="num">Chapter 08</span>Private cloud and GreenLake<span class="weight">15% objective</span></a>
+      <a href="#services"><span class="num">Chapter 09</span>HPE Services<span class="weight">5% objective</span></a>
+      <a href="#ecosystem"><span class="num">Chapter 10</span>Ecosystem positioning<span class="weight">20% objective</span></a>
+      <a href="#review"><span class="num">Chapter 11</span>Review, then propose growth<span class="weight">10% + 10%</span></a>
+      <a href="#build"><span class="num">Chapter 12</span>Building a solution<span class="weight">5% objective</span></a>
+      <a href="#practice"><span class="num">Practice</span>Questions with answers<span class="weight">By objective area</span></a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="start">
+  <div class="container read">
+    <h2>Start here</h2>
+    <p>HPE0-V18 is the HPE Edge-to-Cloud Fundamentals exam. It validates skills in designing foundational HPE solutions using cloud services, compute, storage, networking, and services. Candidates should help with solution design, take part in administration tasks, and understand the high level financial implications of a solution.</p>
+    <p>Typical candidates have 6 to 12 months of experience in this work, often as presales solution architects. Passing this exam completes one of four requirements of HPE ATP - Edge-to-cloud architect, alongside HPE3-CL18, HPE3-CL19, and HPE3-CL01. Recommended training is the 5 day HPE Edge-to-Cloud Fundamentals Rev. 26.21 course.</p>
+    <table>
+      <caption>Published objective weights</caption>
+      <thead><tr><th>Weight</th><th>Objective area</th></tr></thead>
+      <tbody>
+        <tr><td>25%</td><td>Recommend and position HPE Edge-to-Cloud offerings for customer use cases</td></tr>
+        <tr><td>20%</td><td>Position solutions, workloads, and alliance partner ecosystem components for a use case</td></tr>
+        <tr><td>15%</td><td>Explain HPE Private Cloud Solutions</td></tr>
+        <tr><td>10%</td><td>Review an HPE Edge-to-Cloud solution based on customer needs</td></tr>
+        <tr><td>10%</td><td>Prepare a proposal to grow an installed solution</td></tr>
+        <tr><td>5% each</td><td>Gather requirements; describe Solutions Management; describe Services; build a solution</td></tr>
+      </tbody>
+    </table>
+    <div class="stat-row">
+      <div class="stat"><span class="figure">50</span><span class="caption-text">Questions</span></div>
+      <div class="stat"><span class="figure">90</span><span class="caption-text">Minutes</span></div>
+      <div class="stat"><span class="figure">65%</span><span class="caption-text">Passing score</span></div>
+      <div class="stat"><span class="figure">60%</span><span class="caption-text">In the top three areas</span></div>
+    </div>
+    <p class="small secondary-text">Weights and format from the HPE0-V18 exam guide, September 2026 Revision 2. Certification requirements from the HPE ATP data sheet, November 2026 Revision 4. Both checked 2026-12-21. Full source ledger in the repository file references/sources.md.</p>
+  </div>
+</section>
+
+<section class="section alt" id="requirements">
+  <div class="container read">
+    <h2>From requirements to a recommendation</h2>
+    <p>Most scenarios are decided before product names appear. The scenario states a need, a constraint, or a risk. The correct option answers that need. Three wrong options usually describe real products used for the wrong job.</p>
+    <ol>
+      <li><strong>Name the requirement</strong> in the customer's terms: workload, location, scale, recovery need, operating model, who manages the result.</li>
+      <li><strong>Separate business from technical requirements.</strong> Business: why. Technical: processor, memory, power budget, support boundary.</li>
+      <li><strong>Verify fit with evidence.</strong> Course module 1 names the tools: QuickSpecs, Ninja Online, Power Advisor, Seismic, Demonstration Portal, One Config Advanced, and Juniper Resources.</li>
+      <li><strong>Then recommend.</strong> Every element should trace back to a stated requirement.</li>
+    </ol>
+    <div class="two-col">
+      <div class="tile"><h3>QuickSpecs</h3><p>Answers: does this named configuration support the required component? A family name is a starting point for a search, not a confirmed configuration.</p></div>
+      <div class="tile"><h3>Power Advisor</h3><p>Answers: what will this configuration draw? Use it when a room, rack, or circuit has a defined power budget.</p></div>
+    </div>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>A customer needs a server supporting a specific processor and memory capacity. The proposal names a candidate system, not yet confirmed. Check first: the system's QuickSpecs for that processor and memory support. Power Advisor answers a different question, choosing a larger family confirms nothing, and the current server describes the old design.</p>
+    </div>
+    <div class="selfcheck">
+      <h3>Check yourself</h3>
+      <p>A room has a power budget and two candidate configurations. Which tool compares them? Power Advisor, applied to each configuration. A scenario asks whether a named system supports a processor. Which document settles it? That system's QuickSpecs.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="positioning">
+  <div class="container read on-dark">
+    <h2>Positioning offerings for a use case</h2>
+    <p class="secondary-text">25 percent. The largest objective area.</p>
+    <p>Positioning means completing one sentence before you look at the options: the customer needs this requirement, the controlling constraint is that, so evaluate this offering, because it matches, and I would change this if that condition appeared.</p>
+    <p>Three decisions repeat across the paper. Placement decides the platform conversation. Protection is a requirement in its own right, never a by-product of capacity. Management belongs inside the recommendation, not after it.</p>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>A small legal office wants a recoverable copy if files are deleted or the primary system fails. Position a backup approach matched to defined recovery needs. More capacity answers a capacity requirement. A faster tier answers a performance requirement. Neither answers recovery.</p>
+    </div>
+    <div class="mistakes" style="color: var(--text)">
+      <h3 style="color: var(--text)">Common mistakes</h3>
+      <ul>
+        <li>Recommending the product you know best before restating the requirement.</li>
+        <li>Treating two product families as interchangeable because both carry the same vendor name.</li>
+        <li>Answering a recovery requirement with capacity, or a capacity requirement with a faster tier.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="compute">
+  <div class="container read">
+    <h2>HPE compute solutions</h2>
+    <p>Course module 2 lists the portfolio as ProLiant ML, ProLiant DL, ProLiant DL XD, Edgeline, Synergy, Compute Scale-Up Server, and Superdome Flex, plus an HPC and AI-era portfolio of Cray, Compute XD, and ProLiant XD, with Slingshot and liquid cooling. Learn each family by the workload that points to it.</p>
+    <table>
+      <caption>Position compute by workload character</caption>
+      <thead><tr><th>Family</th><th>Evaluate first when the scenario stresses</th></tr></thead>
+      <tbody>
+        <tr><td>ProLiant ML and DL</td><td>General purpose enterprise workloads in a conventional server role</td></tr>
+        <tr><td>ProLiant DL XD, Compute XD</td><td>Demanding, data intensive, HPC, or AI-era workloads</td></tr>
+        <tr><td>Edgeline</td><td>Workloads at the edge, close to operational technology and data sources, with limited connectivity</td></tr>
+        <tr><td>Synergy</td><td>Composable infrastructure for a defined workload design</td></tr>
+      </tbody>
+    </table>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>A utility must process sensor data at remote substations with limited connectivity to the central site. Evaluate Edgeline first: proximity and limited backhaul control the choice. Centralised ProLiant answers a different placement, Compute XD answers a different workload character, and an office workstation ignores remote supportability.</p>
+    </div>
+    <p>Management sits inside the compute decision. iLO is embedded in HPE servers for setup, health monitoring, and power and thermal control, and integrates with Compute Ops Management and OneView. A recommendation that ignores how servers will be run is incomplete.</p>
+  </div>
+</section>
+
+<section class="section alt" id="storage">
+  <div class="container read">
+    <h2>HPE storage solutions</h2>
+    <p>Storage scenarios mix three requirement types. Keep them apart:</p>
+    <div class="tile-grid three">
+      <div class="tile"><h3>Capacity</h3><p>How much room. Drive types, thin provisioning, compression, and deduplication live here.</p></div>
+      <div class="tile"><h3>Performance</h3><p>How fast. Media choices such as NVMe, and tiering decisions, live here.</p></div>
+      <div class="tile"><h3>Protection</h3><p>How recovery works. RAID, backup types, and the 3-2-1-1-0 rule live here.</p></div>
+    </div>
+    <p>Module 3 outlines SMB-level products HPE MSA and HPE Alletra Storage MP B10000, plus storage networking: SAN concepts, protocols FC, iSCSI, and NVMe-oF, adapters, and transceivers. Protocol usually follows the existing environment or a stated requirement. Adapters and transceivers answer whether hosts actually connect.</p>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>An SMB must recover project files after accidental deletion and loss of its primary storage. Two actions fit: maintain a separate backup copy, and define the recovery needs it must support. A second folder on the same system shares the failure. Extra capacity prevents nothing.</p>
+    </div>
+    <div class="mistakes">
+      <h3>Common mistakes</h3>
+      <ul>
+        <li>Treating capacity as protection.</li>
+        <li>Treating RAID inside one array as a substitute for a separate recoverable copy.</li>
+        <li>Skipping the recovery definition step.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="networking">
+  <div class="container read">
+    <h2>HPE networking solutions</h2>
+    <p>Networking scenarios test two skills at once: matching a portfolio element to a network requirement, and insisting that administrator access is secure. Answering only the first half misses the point of the scenario.</p>
+    <p>Module 4 presents the Aruba Networking CX portfolio, Aruba Central, Comware-based switches, the Juniper Networking portfolio, Mist AI, and AOS-CX concepts. Match the element to the requirement in the scenario: access, data centre switching, routing, or management and observability. Confirm current roles in the HPE Networking Documentation portal.</p>
+    <div class="callout">
+      <strong>Secure management: SSH, AAA, RBAC</strong>
+      <p>SSH protects the management session. AAA controls who may manage devices and records what they do. RBAC limits each role to the actions that role needs. An unprotected management connection is answered by these controls, not by office hours limits or cosmetic changes.</p>
+    </div>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>A school district manages network devices over an unprotected connection and wants exposure reduced. Prioritise a secure management method supported by the devices. Separating user traffic is sound design, but it does not protect the management session the scenario asked about. Choosing a portfolio, Aruba or Juniper, also does not automatically secure administrator access.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section dark" id="management">
+  <div class="container read on-dark">
+    <h2>HPE solutions management</h2>
+    <p class="secondary-text">5 percent objective, course module 5.</p>
+    <p>Management scenarios test one habit: match the lifecycle task to the right console. Assuming one console answers every task is the error this objective exists to catch.</p>
+    <table>
+      <caption>Match the task to the management option</caption>
+      <thead><tr><th>Option</th><th>Job in a scenario</th></tr></thead>
+      <tbody>
+        <tr><td>HPE OneView</td><td>Infrastructure management and lifecycle tasks for supported HPE infrastructure</td></tr>
+        <tr><td>iLO</td><td>Embedded server management: setup, health monitoring, power and thermal control</td></tr>
+        <tr><td>Compute Ops Management</td><td>Cloud based operations for HPE compute, integrating with iLO</td></tr>
+        <tr><td>Data Services Cloud Console</td><td>Managing data services and related storage capabilities</td></tr>
+      </tbody>
+    </table>
+    <p>Two requests at once, infrastructure lifecycle and data services, take two different consoles. Neither is the automatic answer to the other's task, and they are not two names for one console.</p>
+    <p class="next-step">Continue to the <a href="#virtualization">next chapter</a>, and test yourself in the <a href="#practice">practice section</a> below.</p>
+  </div>
+</section>
+
+<section class="section" id="virtualization">
+  <div class="container read">
+    <h2>Virtualization and containers</h2>
+    <p>Read the application architecture before choosing a deployment model. Module 6 covers virtual and containerised workload concepts, then outlines HPE Morpheus VM Essentials.</p>
+    <div class="two-col">
+      <div class="tile"><h3>Virtual machine</h3><p>A full operating system environment on shared physical infrastructure. Fits a stable application that needs its own operating system and consolidation onto shared servers.</p></div>
+      <div class="tile"><h3>Containers</h3><p>Independently deployable components packaged with their dependencies. Fits a new application built from separate components the team wants to assess for container placement.</p></div>
+    </div>
+    <p>Containers and virtual machines are not the same deployment model, and splitting an application into containers before assessing its requirements reverses the method. Choosing a platform before identifying how components will be deployed does the same.</p>
+  </div>
+</section>
+
+<section class="section alt" id="private-cloud">
+  <div class="container read">
+    <h2>Private cloud and GreenLake</h2>
+    <p>15 percent. The third largest objective area. The exam skill is comparative: match hosting location, operating model, and consumption approach to the customer's stated requirements. No model wins universally.</p>
+    <p>HPE describes GreenLake as a unified platform experience for hybrid estates, spanning compute, storage, networking, private cloud, and edge, including co-location and air-gapped locations. GreenLake Flex Solution is described as running a workload as a service at the customer's location, paying for infrastructure used.</p>
+    <p>Module 7 names the portfolio: Private Cloud Business Edition, Alletra Storage dHCI, Morpheus VM Essentials, Morpheus Enterprise, OpsRamp, Private Cloud AI, Zerto, and Cloud Vault, at introduction level for the software elements. Recognise which requirement each element answers. Confirm current roles on vendor pages before quoting them.</p>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>A small manufacturer must keep applications at its own facility and has staff to operate them. Assess on-premises hosting first. Company size alone never justifies a GreenLake recommendation, and a private cloud model chosen without checking where it will be hosted skips the question the scenario is asking.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="services">
+  <div class="container read">
+    <h2>HPE Services</h2>
+    <p>5 percent. Services scenarios test timing. Advice before a design exists. Implementation during a defined deployment. Managed and support services after launch.</p>
+    <table>
+      <caption>Match the service to the moment</caption>
+      <thead><tr><th>Service</th><th>Need it answers</th></tr></thead>
+      <tbody>
+        <tr><td>Advisory</td><td>Assess requirements and shape an approach</td></tr>
+        <tr><td>Professional</td><td>Defined implementation work against a plan</td></tr>
+        <tr><td>Education</td><td>Skills for the people who run and use the result</td></tr>
+        <tr><td>Financial</td><td>The commercial side of the investment</td></tr>
+        <tr><td>Managed</td><td>Ongoing operation after deployment</td></tr>
+        <tr><td>Support</td><td>Ongoing technical support within stated boundaries</td></tr>
+      </tbody>
+    </table>
+    <p>Module 8 also covers HPE Juniper Networking support services, which the exam guide names separately. A product purchase is not operational support, and a warranty is not architecture planning. The proposition as a whole answers five verbs: plan, build, learn, fund, run, and support.</p>
+  </div>
+</section>
+
+<section class="section dark" id="ecosystem">
+  <div class="container read on-dark">
+    <h2>Ecosystem positioning</h2>
+    <p class="secondary-text">20 percent. The second largest objective area.</p>
+    <p>Combined solutions are a claim that must be verified, not a list of names. Work in five steps: start from the use case, place the HPE elements, place the partner component by its contribution, verify supported versions and compatibility for the combination, and honour any stated retention constraint for existing investment.</p>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>A customer recently bought a partner stack that must keep running. Retain it as an explicit constraint and validate new HPE components around its supported integrations. Replacing a just-purchased system for tidiness fails the brief. Including the combination without checking versions, data paths, and support ownership fails at the interfaces, which is where multi supplier risk concentrates.</p>
+    </div>
+    <p>This guide teaches the verification method rather than a fixed partner list, because the exam guide states the objective without publishing a partner matrix. Confirm current partner information on HPE partner resources when preparing customer material.</p>
+  </div>
+</section>
+
+<section class="section" id="review">
+  <div class="container read">
+    <h2>Review a solution, then propose growth</h2>
+    <p>10 percent each. Together they carry one habit: evidence before commitment.</p>
+    <p><strong>Review</strong> walks a design back through its brief. Trace every requirement to an element and every element to a requirement. Check sizing against observed demand, placement and path headroom, interoperability of the combination, resilience, lifecycle support, and recorded assumptions. Peak utilisation near a link limit contradicts a spare bandwidth assumption: record a noncompliance finding now, while revision is still cheap.</p>
+    <p><strong>Growth proposals</strong> start from the running estate: current metrics, outcomes against the previous business case, and remaining asset value. Protect running workloads. Sequence by the most pressing constraint and by dependency. Separate up-front investment, periodic charges, and consumption-linked payments, because a cash-flow timing problem is not a total cost problem.</p>
+    <div class="callout">
+      <strong>Evidence that satisfies a requirement</strong>
+      <p>Delivery to site is not evidence. A recorded test against the stated requirement is. Where evidence is not yet available, hand over an agreed open acceptance item with an owner, a test method, and a due date.</p>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="build">
+  <div class="container read">
+    <h2>Building a solution</h2>
+    <p>5 percent objective, course module 9. This is the integration test: every chapter contributes one decision, and the scenario checks whether they fit together.</p>
+    <ol>
+      <li>Restate the brief as requirements and constraints.</li>
+      <li>Place each workload on its own justification, not one placement for everything.</li>
+      <li>Plan compute, storage, and networking as one design, checked layer against layer.</li>
+      <li>Add management, secure administration, and the operating model.</li>
+      <li>Add ecosystem components only where they contribute, after verification.</li>
+      <li>Review against the brief, then present for a decision: business problem, recommendation, measurable outcomes, risks, financial impacts, implementation sequence.</li>
+    </ol>
+    <div class="example-box">
+      <p class="label">Worked example</p>
+      <p>A distribution business has a head office, depots staffed in office hours, and inspection points that must keep working when the depot link drops. Place inspection processing at the edge near the process. Keep routine services centralised. Protect central data with a separate backup copy matched to recovery needs. Manage the estate centrally with consistent policy and visibility, without requiring identical hardware everywhere. Then demonstrate the brief: disconnect the link and show local operation, delete a file and restore it from backup.</p>
+    </div>
+    <p>Build by dependency, not by component price. Power, switching, storage connectivity, and management services come before the workloads that rely on them.</p>
+  </div>
+</section>
+
+<section class="section" id="practice">
+  <div class="container read">
+    <h2>Practice questions</h2>
+    <p>Work through the questions in this section by objective area, check each explanation, then revisit the chapter behind any area you missed. A larger set organised the same way is published as practice questions on <a href="https://www.certsprime.com/hp/hpe0-v18">CertsPrime</a>.</p>
+    <p>The questions below mirror the method. For each one, name the controlling requirement before opening the answer. The repository file content/practice-questions.md carries the full set of 20, two per objective area.</p>
+
+    <div class="question">
+      <h3>1. Requirements: processor and memory support</h3>
+      <p>A proposal names a candidate server for a stated processor and memory capacity, configuration not yet confirmed. What should the architect check first?</p>
+      <ol class="options"><li>A. Power Advisor for operating system support</li><li>B. The system's QuickSpecs for the required processor and memory support</li><li>C. A larger system family, without checking configurations</li><li>D. The customer's current server model as the estimate</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: B</p><p class="explanation">Confirmed component support is the controlling requirement, and QuickSpecs is the document that verifies it. Power Advisor answers a power question. Chapter: requirements.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>2. Positioning: recovery for a small office</h3>
+      <p>A small legal office wants a recoverable copy if files are deleted or the primary system fails. Which recommendation fits?</p>
+      <ol class="options"><li>A. A backup copy matched to the office's recovery needs</li><li>B. More primary capacity, all files on one system</li><li>C. A faster tier, with no second copy</li><li>D. More user accounts for self-restore</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: A</p><p class="explanation">The requirement type is protection. Capacity, tier speed, and accounts answer different requirements. Chapter: storage.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>3. Compute: processing at remote substations</h3>
+      <p>Sensor data must be processed at remote substations with limited connectivity to the central site. Which family do you evaluate first?</p>
+      <ol class="options"><li>A. ProLiant, for a centralised environment</li><li>B. Compute XD, for a centralised data intensive workload</li><li>C. Edgeline, for compute close to the data source</li><li>D. A standard office workstation</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: C</p><p class="explanation">Placement controls the choice. Limited connectivity and proximity to sensors point to edge compute. Chapter: compute.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>4. Networking: unprotected administrator access</h3>
+      <p>Staff manage network devices over an unprotected connection. The district wants to reduce exposure of management traffic. What should it prioritise?</p>
+      <ol class="options"><li>A. The same connection, restricted to office hours</li><li>B. Device names that hide the vendor</li><li>C. User subnet changes only, management unchanged</li><li>D. A secure management method supported by the devices</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: D</p><p class="explanation">SSH, AAA, and RBAC answer the stated exposure. The other options leave the management session unprotected. Chapter: networking.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>5. Management: two tasks, two consoles</h3>
+      <p>A team must manage infrastructure through its lifecycle, and separately manage data services through a cloud console. Which mapping fits?</p>
+      <ol class="options"><li>A. One console for both tasks, whichever is familiar</li><li>B. OneView for lifecycle, the other console used as a lifecycle tool too</li><li>C. OneView for the lifecycle request, Data Services Cloud Console for the data services request</li><li>D. A backup application for both</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: C</p><p class="explanation">Match the console to the task. Data services administration is not a server lifecycle task. Chapter: management.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>6. Private cloud: choosing a hosting model</h3>
+      <p>An SMB compares an on-premises refresh with a GreenLake option. Which TWO steps fit? Select TWO.</p>
+      <ol class="options"><li>A. Recommend GreenLake because the customer is an SMB</li><li>B. Compare hosting requirements with each model</li><li>C. Assess operating needs before positioning GreenLake</li><li>D. Choose before gathering requirements</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answers: B and C</p><p class="explanation">Requirements decide between models. Size and assumptions do not. Chapter: private cloud.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>7. Services: planning before deployment</h3>
+      <p>Leaders need help assessing requirements and shaping a plan before any deployment. Which service comes first?</p>
+      <ol class="options"><li>A. Advisory Services</li><li>B. Professional Services, to implement first</li><li>C. Managed Services, to operate the undeployed environment</li><li>D. A warranty as a planning substitute</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: A</p><p class="explanation">Timing controls the answer. Planning help precedes a design; implementation and operations follow it. Chapter: services.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>8. Ecosystem: a recently purchased stack</h3>
+      <p>A customer recently bought a partner stack that must keep running in the new solution. What should the proposal do?</p>
+      <ol class="options"><li>A. Replace it for design uniformity</li><li>B. Validate new components around the retained stack and its supported integrations</li><li>C. Include it without checking versions</li><li>D. Defer compatibility checks until after deployment</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: B</p><p class="explanation">The recent purchase is a retention constraint. Verify the combination before proposing it. Chapter: ecosystem positioning.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>9. Review: a link near its limit</h3>
+      <p>Review data shows peak utilisation close to a site link limit that the design treats as adequate. What belongs in the review?</p>
+      <ol class="options"><li>A. An assumption of spare bandwidth in production</li><li>B. A noncompliance finding, assessed before commitment</li><li>C. Approval because downstream components are reputable</li><li>D. A revisit note after the first incident</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: B</p><p class="explanation">Review exists to surface this finding while revision is still cheap. Chapter: review.</p></details>
+    </div>
+
+    <div class="question">
+      <h3>10. Building: local response through an outage</h3>
+      <p>A distribution centre must inspect packages and respond locally when its central link is unavailable. Where does time-sensitive processing belong?</p>
+      <ol class="options"><li>A. Only in the central site</li><li>B. In a remote environment with no local path</li><li>C. On a storage system alone</li><li>D. At the edge, near the inspection process</li></ol>
+      <details><summary>Show answer and explanation</summary><p class="answer-line">Answer: D</p><p class="explanation">Local response requires edge placement, with compute, storage, and networking planned together. Chapter: building a solution.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="section alt" id="resources">
+  <div class="container read">
+    <h2>Resources</h2>
+    <h3>Official vendor resources</h3>
+    <p>HPE product and documentation pages for confirming product roles. Inclusion here does not imply endorsement of this guide by HPE.</p>
+    <ul>
+      <li><a href="https://www.hpe.com/us/en/collaterals/collateral.a50015732enw.html">HPE Edge-to-Cloud Fundamentals Rev. 26.21 course data sheet</a>: audience, objectives, and the nine modules behind these chapters. Hewlett Packard Enterprise.</li>
+      <li><a href="https://www.hpe.com/us/en/greenlake.html">GreenLake</a>: the unified platform experience for hybrid estates, private cloud, and edge. Hewlett Packard Enterprise.</li>
+      <li><a href="https://networkingdocs.hpe.com/documentation/">HPE Networking Documentation</a>: Juniper Networking and Aruba Networking documentation. Hewlett Packard Enterprise.</li>
+      <li><a href="https://www.hpe.com/us/en/collaterals/collateral.c04154343.html">HPE iLO QuickSpecs</a>: embedded server management role and generations. Hewlett Packard Enterprise.</li>
+    </ul>
+    <h3>Certification sources</h3>
+    <ul>
+      <li><a href="https://certification-learning.hpe.com/tr/datasheet/exam/HPE0-V18?version=1">HPE0-V18 Exam Preparation Guide</a>: format and weights, September 2026 Revision 2. Hewlett Packard Enterprise.</li>
+      <li><a href="https://certification-learning.hpe.com/tr/datasheet/certification/ATP-EdgCldAr">HPE ATP - Edge-to-cloud architect</a>: certification requirements, November 2026 Revision 4. Hewlett Packard Enterprise.</li>
+    </ul>
+    <h3>Practice questions</h3>
+    <p>Practice questions: work through the <a href="#practice">practice section</a> above by topic, then return to the chapter behind each miss.</p>
+  </div>
+</section>
+
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head"><h2>FAQ</h2></div>
+    <div class="faq-item"><h3>Is HPE0-V18 the whole ATP certification?</h3><p>No. It is one of four requirements, beside HPE3-CL18, HPE3-CL19, and HPE3-CL01, in an Associate level certification with no prerequisites for new candidates.</p></div>
+    <div class="faq-item"><h3>How do I choose between OneView and Data Services Cloud Console?</h3><p>By task. Infrastructure lifecycle points to OneView. Data services administration points to Data Services Cloud Console. They are not interchangeable answers.</p></div>
+    <div class="faq-item"><h3>Does private cloud always beat on-premises hosting?</h3><p>No. Compare hosting location, operating model, and consumption approach against the stated requirements. A site-bound manufacturer with in-house operators is a case where on-premises comes first.</p></div>
+    <div class="faq-item"><h3>Where can I do more practice questions?</h3><p>Work through the questions in the <a href="#practice">practice section</a> by objective area, and use the 20 questions in the repository practice file between chapters.</p></div>
+    <div class="faq-item"><h3>What should I re-check before booking?</h3><p>The live HPE exam guide. This guide is based on September 2026 Revision 2, checked 2026-12-21, and exam guides are revised over time.</p></div>
+  </div>
+</section>
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>HPE0-V18 Edge-to-Cloud Fundamentals</h3>
+        <p>Concept chapters with worked examples, mapped to the published HPE0-V18 objective weights. Sources checked 2026-12-21. See the repository source ledger for versions and access dates.</p>
+      </div>
+      <div>
+        <h3>Study</h3>
+        <ul>
+          <li><a href="#contents">Contents</a></li>
+          <li><a href="#practice">Practice questions</a></li>
+          <li><a href="#faq">FAQ</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>Resources</h3>
+        <ul>
+          <li><a href="https://certification-learning.hpe.com/tr/datasheet/exam/HPE0-V18?version=1">HPE0-V18 exam guide</a></li>
+          <li><a href="https://www.hpe.com/us/en/greenlake.html">HPE GreenLake</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="legal">Product and certification names belong to their owners and are used here to identify the products and exams they belong to. This is study material for readers preparing for HPE0-V18. Exam facts are drawn from HPE sources listed in the resources section and should be confirmed against the live exam guide before booking. Practice questions are also published by <a href="https://www.certsprime.com/">CertsPrime</a>.</p>
+  </div>
+</footer>
+</body>
+</html>
